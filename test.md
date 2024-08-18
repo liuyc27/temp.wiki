@@ -64,8 +64,8 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
       
     The classification is based on the following mathematical definitions.
   
-    Given a strength-change TAD:  
-  '''
+    Given a strength-change TAD, 
+
       - **$m_1$**: Median value of KR-normalized Hi-C contact frequencies within the TAD in condition 1.  
       
       - **$m_2$**: Median value of KR-normalized Hi-C contact frequencies within the same TAD region in condition 2.  
@@ -75,7 +75,7 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
       - **$s_2$**: Sum of KR-normalized Hi-C contact frequencies across all condition 2 TADs.  
       
     If the condition $m_2 \times \frac{s_1}{s_2} < 1$ is satisfied, the TAD is classified as a **strength-change up TAD**. Otherwise, it is classified as a **strength-change down TAD**.  
-  '''
+
   
 4. Here are a few simple demonstrations of the output from the `subdivide_strength_change.py` script.
 
