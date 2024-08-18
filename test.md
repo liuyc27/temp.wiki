@@ -128,9 +128,8 @@ Next, illustrations will display the representation of various reorganization ty
 
 ![a strength-change demo](https://github.com/liuyc27/temp/blob/main/strength-change.png?raw=true)  
 
-> - **Complex:**  "All remaining reorganized TADs that do not fit into the previously defined sub-types are classified as complex TADs."  
+__**Complex:**  "All remaining reorganized TADs that do not fit into the previously defined sub-types are classified as complex TADs."  
 
 ![a complex demo](https://github.com/liuyc27/temp/blob/main/complex.png?raw=true)  
-***
 
 
