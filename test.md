@@ -49,14 +49,14 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
 - Chromosome Number (chr), Start Position (start), End Position (end), range, type, origin, subtype, significant.
   
   
-   ## 2. Reorganized TADs are categorized into six types: loss, merge, split, complex, zoom, and strength-change.
+## 2. Reorganized TADs are categorized into six types: loss, merge, split, complex, zoom, and strength-change.
   
 - Type column includes the types : loss, merge, split, complex. 
 - Subtype column includes zoom and strength-change. 
 - subdivide_strength_change column includes two subtypes of strength-change:strength-change up and strength-change down.
       
       
-   ## 3. A strength-change TAD can be classified into two subtypes:
+## 3. A strength-change TAD can be classified into two subtypes:
   
 - Strength-change up TAD :  Indicates an increase in Hi-C contact frequencies under biological condition 2.
       
