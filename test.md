@@ -90,7 +90,7 @@ Given a strength-change TAD :
 
 Here are A few simple demonstrations of the output from the subdivide_strength_change.py script.
 
-* - **Filtering TADs Reorganization Types by Location**
+* Filtering TADs Reorganization Types by Location
 
 You can use 'chr', 'start', 'end', or 'range' to filter specific TADs or sets of TADs.
 
@@ -102,7 +102,7 @@ For example, by specifying chr=1, start=20680000, end=20830000, you can locate t
 
 ![a loss demo](https://github.com/liuyc27/temp/blob/main/loss.png?raw=true)  
 
-- **Filtering TADs by Reorganization Type**
+* Filtering TADs by Reorganization Type
 
 Alternatively, you can choose your interested reorganization type from 'type', 'subtype', or 'strength change' to see all related TADs.
 
@@ -112,7 +112,7 @@ For instance, setting type='merge' and origin='condition1' allows you to query a
 
 ![a merge demo](https://github.com/liuyc27/temp/blob/main/merge.png?raw=true)  
 
-- **Other Examples**
+* Other Examples
 
 Next, illustrations will display the representation of various reorganization types in the output file. Red rectangles highlight the TADs identified in biological condition 1 and their corresponding status in biological condition 2, for a specific reorganization type.
 
