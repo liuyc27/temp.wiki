@@ -98,9 +98,9 @@ Subsequently, you can directly observe the reorganization types of these TADs in
 
 For example, by specifying chr=1, start=20680000, end=20830000, you can locate the specific TAD in the file and determine that its reorganization type is 'loss'.
 
-     - **Loss:**  "Condition 2 has no TAD that overlaps with or is identical to the reorganized TAD."  
+  - **Loss:**  "Condition 2 has no TAD that overlaps with or is identical to the reorganized TAD."  
 
-     ![a loss demo](https://github.com/liuyc27/temp/blob/main/loss.png?raw=true)  
+  ![a loss demo](https://github.com/liuyc27/temp/blob/main/loss.png?raw=true)  
 
 - **Filtering TADs by Reorganization Type**
 
