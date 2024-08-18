@@ -49,7 +49,8 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
 The output file comprises multiple columns.
 
 - Chromosome Number (chr), Start Position (start), End Position (end), range, type, origin, subtype, significant.
-  
+
+Each row stores information about different TADs.
   
 ## 2. Categories of Reorganized TADs
 
