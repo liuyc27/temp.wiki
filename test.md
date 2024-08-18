@@ -77,47 +77,47 @@ Given a strength-change TAD:
       If the condition (m1 / m2) * (s1 / s2) < 1 is satisfied, the TAD is classified as a strength-change up TAD. Otherwise, it is classified as a strength-change down TAD.
 
   
-   ## 4. Here are a few simple demonstrations of the output from the `subdivide_strength_change.py` script.
+## 4. Here are a few simple demonstrations of the output from the `subdivide_strength_change.py` script.
 
-      - **Filtering TADs Reorganization Types by Location**
+- **Filtering TADs Reorganization Types by Location**
 
-      You can use 'chr', 'start', 'end', or 'range' to filter specific TADs or sets of TADs.
+You can use 'chr', 'start', 'end', or 'range' to filter specific TADs or sets of TADs.
 
-      Subsequently, you can directly observe the reorganization types of these TADs in biological condition 2 in the 'type', 'subtype', or 'subdivide_strength_change' columns.
+Subsequently, you can directly observe the reorganization types of these TADs in biological condition 2 in the 'type', 'subtype', or 'subdivide_strength_change' columns.
 
-      For example, by specifying chr=1, start=20680000, end=20830000, you can locate the specific TAD in the file and determine that its reorganization type in biological condition 2 is 'loss'.
+For example, by specifying chr=1, start=20680000, end=20830000, you can locate the specific TAD in the file and determine that its reorganization type in biological condition 2 is 'loss'.
 
-      - **Loss:**  "Condition 2 has no TAD that overlaps with or is identical to the reorganized TAD."  
+- **Loss:**  "Condition 2 has no TAD that overlaps with or is identical to the reorganized TAD."  
 
-       ![a loss demo](https://github.com/liuyc27/temp/blob/main/loss.png?raw=true)  
+![a loss demo](https://github.com/liuyc27/temp/blob/main/loss.png?raw=true)  
 
-      - **Filtering TADs by Reorganization Type**
+- **Filtering TADs by Reorganization Type**
 
-      Alternatively, you can choose your interested reorganization type from 'type', 'subtype', or 'strength change' to see all related TADs.
+Alternatively, you can choose your interested reorganization type from 'type', 'subtype', or 'strength change' to see all related TADs.
 
-      For instance, setting type='merge' and origin='condition1' allows you to query all TADs with a reorganization type of 'merge' (biological condition 1). For each of these TADs, except for those classified as 'loss', corresponding entries in biological condition 2 are provided immediately following the information for condition 1.
+For instance, setting type='merge' and origin='condition1' allows you to query all TADs with a reorganization type of 'merge' (biological condition 1). For each of these TADs, except for those classified as 'loss', corresponding entries in biological condition 2 are provided immediately following the information for condition 1.
 
-      - **Merge:**  "The reorganized TAD has a many-to-one identical or overlapping relationship with a TAD in condition 2."  
+- **Merge:**  "The reorganized TAD has a many-to-one identical or overlapping relationship with a TAD in condition 2."  
 
-       ![a merge demo](https://github.com/liuyc27/temp/blob/main/merge.png?raw=true)  
+![a merge demo](https://github.com/liuyc27/temp/blob/main/merge.png?raw=true)  
 
-      - **Other Examples**
+- **Other Examples**
 
-      Next, illustrations will display the representation of various reorganization types in the output file. Red rectangles highlight the TADs identified in biological condition 1 and their corresponding status in biological condition 2, for a specific reorganization type.
+Next, illustrations will display the representation of various reorganization types in the output file. Red rectangles highlight the TADs identified in biological condition 1 and their corresponding status in biological condition 2, for a specific reorganization type.
 
-      - **Split:**  "The reorganized TAD has either a one-to-many identical relationship or a one-to-many overlapping relationship with TADs in condition 2."  
+- **Split:**  "The reorganized TAD has either a one-to-many identical relationship or a one-to-many overlapping relationship with TADs in condition 2."  
 
-       ![a split demo](https://github.com/liuyc27/temp/blob/main/split.png?raw=true)  
+![a split demo](https://github.com/liuyc27/temp/blob/main/split.png?raw=true)  
 
-      - **Zoom:**  "The reorganized TAD has a one-to-one overlapping relationship with a TAD in condition 2."  
+- **Zoom:**  "The reorganized TAD has a one-to-one overlapping relationship with a TAD in condition 2."  
 
-       ![a zoom demo](https://github.com/liuyc27/temp/blob/main/zoom.png?raw=true)  
+![a zoom demo](https://github.com/liuyc27/temp/blob/main/zoom.png?raw=true)  
 
-      - **Strength-change:**  "The reorganized TAD in condition 1 has a one-to-one identical relationship with a TAD in condition 2."  
+- **Strength-change:**  "The reorganized TAD in condition 1 has a one-to-one identical relationship with a TAD in condition 2."  
 
-       ![a strength-change demo](https://github.com/liuyc27/temp/blob/main/strength-change.png?raw=true)  
+![a strength-change demo](https://github.com/liuyc27/temp/blob/main/strength-change.png?raw=true)  
 
-      - **Complex:**  "All remaining reorganized TADs that do not fit into the previously defined sub-types are classified as complex TADs."  
+- **Complex:**  "All remaining reorganized TADs that do not fit into the previously defined sub-types are classified as complex TADs."  
 
-       ![a complex demo](https://github.com/liuyc27/temp/blob/main/complex.png?raw=true)  
+![a complex demo](https://github.com/liuyc27/temp/blob/main/complex.png?raw=true)  
 
