@@ -96,7 +96,7 @@ You can use 'chr', 'start', 'end', or 'range' to filter specific TADs or sets of
 
 Subsequently, you can directly observe the reorganization types of these TADs in biological condition 2 within the 'type', 'subtype', or 'subdivide_strength_change' columns.
 
-For example, by specifying chr=1, start=20680000, end=20830000, you can locate the specific TAD in the file and determine that its reorganization type in biological condition 2 is 'loss'.
+For example, by specifying chr=1, start=20680000, end=20830000, you can locate the specific TAD in the file and determine that its reorganization type is 'loss'.
 
 - **Loss:**  "Condition 2 has no TAD that overlaps with or is identical to the reorganized TAD."  
 
