@@ -73,7 +73,7 @@ A strength-change TAD can be classified into two subtypes.
       
 The classification is based on the following mathematical definitions.
 
-Given a strength-change TAD:
+Given a strength-change TAD :
 
       - m1: Median value of KR-normalized Hi-C contact frequencies within the TAD in condition 1.
 
