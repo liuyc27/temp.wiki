@@ -77,7 +77,7 @@ Given a strength-change TAD:
       If the condition (m1 / m2) * (s1 / s2) < 1 is satisfied, the TAD is classified as a strength-change up TAD. Otherwise, it is classified as a strength-change down TAD.
 
   
-## 4. Here are a few simple demonstrations of the output from the `subdivide_strength_change.py` script.
+## 4. Here are a few simple demonstrations of the output from the subdivide_strength_change.py script.
 
 - **Filtering TADs Reorganization Types by Location**
 
@@ -97,7 +97,7 @@ Alternatively, you can choose your interested reorganization type from 'type', '
 
 For instance, setting type='merge' and origin='condition1' allows you to query all TADs with a reorganization type of 'merge' (biological condition 1). For each of these TADs, except for those classified as 'loss', corresponding entries in biological condition 2 are provided immediately following the information for condition 1.
 
-- **Merge:**  "The reorganized TAD has a many-to-one identical or overlapping relationship with a TAD in condition 2."  
+- **Merge:** "The reorganized TAD has a many-to-one identical or overlapping relationship with a TAD in condition 2."  
 
 ![a merge demo](https://github.com/liuyc27/temp/blob/main/merge.png?raw=true)  
 
