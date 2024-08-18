@@ -44,12 +44,12 @@ python diffdomain-py3/subdivide_strength_change.py -f res/adjusted_TADs2.txt_typ
 The final output is saved to `<res/_subdivide_strength_change.txt>`.
 
 **Note:**
-   1. The output file comprises multiple columns.**
+   1. The output file comprises multiple columns.
   
       - Chromosome Number (chr), Start Position (start), End Position (end), range, type, origin, subtype, significant.
   
   
-   2. Reorganized TADs are categorized into six types: loss, merge, split, complex, zoom, and strength-change.**
+   2. Reorganized TADs are categorized into six types: loss, merge, split, complex, zoom, and strength-change.
   
       - Type column includes the types : loss, merge, split, complex. 
       - Subtype column includes zoom and strength-change. 
