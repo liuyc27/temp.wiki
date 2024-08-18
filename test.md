@@ -89,12 +89,8 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
 
      - **Loss:**  
        "Condition 2 has no TAD that overlaps with or is identical to the reorganized TAD."  
-       
-       <br>
 
        ![a loss demo](https://github.com/liuyc27/temp/blob/main/loss.png?raw=true)  
-       
-       <br>
 
    - **Filtering TADs by Reorganization Type**
 
@@ -103,45 +99,26 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
      For instance, setting type='merge' and origin='condition1' allows you to query all TADs with a reorganization type of 'merge' (biological condition 1). For each of these TADs, except for those classified as 'loss', corresponding entries in biological condition 2 are provided immediately following the information for condition 1.
 
      - **Merge:**  "The reorganized TAD has a many-to-one identical or overlapping relationship with a TAD in condition 2."  
-       
-       <br>
 
        ![a merge demo](https://github.com/liuyc27/temp/blob/main/merge.png?raw=true)  
-       
-       <br>
 
    - **Other Examples**
 
      Next, illustrations will display the representation of various reorganization types in the output file. Red rectangles highlight the TADs identified in biological condition 1 and their corresponding status in biological condition 2, for a specific reorganization type.
 
      - **Split:**  "The reorganized TAD has either a one-to-many identical relationship or a one-to-many overlapping relationship with TADs in condition 2."  
-       
-       <br>
 
        ![a split demo](https://github.com/liuyc27/temp/blob/main/split.png?raw=true)  
-       
-       <br>
 
      - **Zoom:**  "The reorganized TAD has a one-to-one overlapping relationship with a TAD in condition 2."  
-       
-       <br>
 
        ![a zoom demo](https://github.com/liuyc27/temp/blob/main/zoom.png?raw=true)  
-       
-       <br>
 
      - **Strength-change:**  "The reorganized TAD in condition 1 has a one-to-one identical relationship with a TAD in condition 2."  
-       
-       <br>
 
        ![a strength-change demo](https://github.com/liuyc27/temp/blob/main/strength-change.png?raw=true)  
-       
-       <br>
 
      - **Complex:**  "All remaining reorganized TADs that do not fit into the previously defined sub-types are classified as complex TADs."  
-       
-       <br>
 
        ![a complex demo](https://github.com/liuyc27/temp/blob/main/complex.png?raw=true)  
-       
-       <br>
+
