@@ -97,7 +97,7 @@ Alternatively, you can choose your interested reorganization type from 'type', '
 
 For instance, setting type='merge' and origin='condition1' allows you to query all TADs with a reorganization type of 'merge' (biological condition 1). For each of these TADs, except for those classified as 'loss', corresponding entries in biological condition 2 are provided immediately following the information for condition 1.
 
-- **Merge:** "The reorganized TAD has a many-to-one identical or overlapping relationship with a TAD in condition2."  
+- **Merge:** "The reorganized TAD has a many-to-one identical or overlapping relationship with a TAD in  condition 2."  
 
 ![a merge demo](https://github.com/liuyc27/temp/blob/main/merge.png?raw=true)  
 
