@@ -56,7 +56,7 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
 - subdivide_strength_change column includes two subtypes of strength-change:strength-change up and strength-change down.
       
       
-## 3. A strength-change TAD can be classified into two subtypes:
+## 3. A strength-change TAD can be classified into two subtypes.
   
 - Strength-change up TAD :  Indicates an increase in Hi-C contact frequencies under biological condition 2.
       
@@ -77,7 +77,9 @@ Given a strength-change TAD:
       If the condition (m1 / m2) * (s1 / s2) < 1 is satisfied, the TAD is classified as a strength-change up TAD. Otherwise, it is classified as a strength-change down TAD.
 
   
-## 4. Here are a few simple demonstrations of the output from the subdivide_strength_change.py script.
+## 4. A few simple demonstrations
+
+Here are A few simple demonstrations of the output from the subdivide_strength_change.py script.
 
 - **Filtering TADs Reorganization Types by Location**
 
