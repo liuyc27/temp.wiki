@@ -124,7 +124,7 @@ Next, illustrations will display the representation of various reorganization ty
 
 ![a zoom demo](https://github.com/liuyc27/temp/blob/main/zoom.png?raw=true)  
 
-- **Strength-change:**  "The reorganized TAD in condition 1 has a one-to-one identical relationship with a TAD in condition 2."  
+> - **Strength-change:**  "The reorganized TAD in condition 1 has a one-to-one identical relationship with a TAD in condition 2."  
 
 ![a strength-change demo](https://github.com/liuyc27/temp/blob/main/strength-change.png?raw=true)  
 
