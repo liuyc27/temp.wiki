@@ -62,7 +62,7 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
       
       - Strength-change down TAD :  Indicates a decrease in Hi-C contact frequencies under biological condition 2. 
       
-    The classification is based on the following mathematical definitions:  
+    The classification is based on the following mathematical definitions.
   
     Given a strength-change TAD:  
   
