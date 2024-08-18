@@ -58,13 +58,13 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
       
    ## 3. A strength-change TAD can be classified into two subtypes:
   
-      - Strength-change up TAD :  Indicates an increase in Hi-C contact frequencies under biological condition 2.
+- Strength-change up TAD :  Indicates an increase in Hi-C contact frequencies under biological condition 2.
       
-      - Strength-change down TAD :  Indicates a decrease in Hi-C contact frequencies under biological condition 2. 
+- Strength-change down TAD :  Indicates a decrease in Hi-C contact frequencies under biological condition 2. 
       
-      The classification is based on the following mathematical definitions.
+The classification is based on the following mathematical definitions.
 
-      Given a strength-change TAD:
+Given a strength-change TAD:
 
       - m1: Median value of KR-normalized Hi-C contact frequencies within the TAD in condition 1.
 
