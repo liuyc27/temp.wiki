@@ -66,8 +66,6 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
   
     Given a strength-change TAD:
 
-    '''
-
       - **$m_1$**: Median value of KR-normalized Hi-C contact frequencies within the TAD in condition 1.  
       
       - **$m_2$**: Median value of KR-normalized Hi-C contact frequencies within the same TAD region in condition 2.  
@@ -75,7 +73,7 @@ The final output is saved to `<res/_subdivide_strength_change.txt>`.
       - **$s_1$**: Sum of KR-normalized Hi-C contact frequencies across all condition 1 TADs.  
       
       - **$s_2$**: Sum of KR-normalized Hi-C contact frequencies across all condition 2 TADs.  
-    '''
+
     If the condition $m_2 \times \frac{s_1}{s_2} < 1$ is satisfied, the TAD is classified as a **strength-change up TAD**. Otherwise, it is classified as a **strength-change down TAD**.  
 
   
