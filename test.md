@@ -90,7 +90,7 @@ Given a strength-change TAD :
 
 Here are A few simple demonstrations of the output from the subdivide_strength_change.py script.
 
-- **Filtering TADs Reorganization Types by Location**
+* - **Filtering TADs Reorganization Types by Location**
 
 You can use 'chr', 'start', 'end', or 'range' to filter specific TADs or sets of TADs.
 
@@ -128,7 +128,7 @@ Next, illustrations will display the representation of various reorganization ty
 
 ![a strength-change demo](https://github.com/liuyc27/temp/blob/main/strength-change.png?raw=true)  
 
-__**Complex:**  "All remaining reorganized TADs that do not fit into the previously defined sub-types are classified as complex TADs."  
+- **Complex:**  "All remaining reorganized TADs that do not fit into the previously defined sub-types are classified as complex TADs." 
 
 ![a complex demo](https://github.com/liuyc27/temp/blob/main/complex.png?raw=true)  
 
