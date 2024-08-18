@@ -57,7 +57,9 @@ Each row stores information about different TADs.
 Reorganized TADs are categorized into six types: loss, merge, split, complex, zoom, and strength-change.
   
 - Type column includes the types : loss, merge, split, complex. 
+
 - Subtype column includes zoom and strength-change. 
+
 - subdivide_strength_change column includes two subtypes of strength-change:strength-change up and strength-change down.
       
       
