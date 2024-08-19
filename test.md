@@ -43,12 +43,12 @@ Running the command:
 ```
 python diffdomain-py3/subdivide_strength_change.py -f res/reorganized_TADs_GM12878_K562_subtypes.txt -h1 https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic -h2 https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic -t1 data/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt -t2 data/GSE63525_K562_Arrowhead_domainlist.txt --out res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt
 ```
-Results is saved to `<res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt>`.
+Final results is saved to `<res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt>`.
 
 # Note:
 ## 1. Output File Structure
 
-The output file comprises multiple columns.
+The output file <res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt> comprises multiple columns.
 
 - Chromosome Number (chr), Start Position (start), End Position (end), range, type, origin, subtype, significant.
 
