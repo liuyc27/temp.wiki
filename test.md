@@ -98,7 +98,7 @@ You can use 'chr', 'start', 'end', or 'range' to filter specific TADs or sets of
 
 Subsequently, you can directly observe the reorganization types of these TADs within the 'type', 'subtype', or 'subdivide_strength_change' columns.The significance of this reorganization is shown in the 'significant' column (0 means not significant, 1 means significant).
 
-For example, by specifying chr=1, start=20680000, end=20830000, you will locate the specific TAD in the file and determine that its reorganization type is 'loss', significant reorganization.
+For example, by specifying chr=1, start=20680000, end=20830000, origin='condition1', you will locate the specific TAD in the file and determine that its reorganization type is 'loss', significant reorganization.
 
 **Loss:**  "Condition 2 has no TAD that overlaps with or is identical to the reorganized TAD."  
 
