@@ -60,7 +60,7 @@ Reorganized TADs are categorized into six types: loss, merge, split, complex, zo
 
 - Subtype column includes zoom and strength-change. 
 
-- subdivide_strength_change column includes two subtypes of strength-change:strength-change up and strength-change down.
+- subdivide_strength_change column includes two subtypes of strength-change : strength-change up and strength-change down.
       
       
 ## 3. Mathematical Definitions of Strength-Change TAD Subtypes
