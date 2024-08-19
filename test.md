@@ -94,9 +94,9 @@ Here are A few simple demonstrations of the output from the subdivide_strength_c
 
 You can use 'chr', 'start', 'end', or 'range' to filter specific TADs or sets of TADs.
 
-Subsequently, you can directly observe the reorganization types of these TADs within the 'type', 'subtype', or 'subdivide_strength_change' columns.You can also see the significance of this reorganization in the "significant" column (0 means not significant, 1 means significant).
+Subsequently, you can directly observe the reorganization types of these TADs within the 'type', 'subtype', or 'subdivide_strength_change' columns.The significance of this reorganization is shown in the 'significant' column (0 means not significant, 1 means significant).
 
-For example, by specifying chr=1, start=20680000, end=20830000, you can locate the specific TAD in the file and determine that its reorganization type is 'loss', significant reorganization.
+For example, by specifying chr=1, start=20680000, end=20830000, you will locate the specific TAD in the file and determine that its reorganization type is 'loss', significant reorganization.
 
 **Loss:**  "Condition 2 has no TAD that overlaps with or is identical to the reorganized TAD."  
 
@@ -106,7 +106,9 @@ For example, by specifying chr=1, start=20680000, end=20830000, you can locate t
 
 Alternatively, you can choose your interested reorganization type from 'type', 'subtype', or 'strength change' to see all related TADs.
 
-For instance, setting type='merge' and origin='condition1' allows you to query all TADs with a reorganization type of 'merge' (biological condition 1). For each of significant reorganization TADs, except for those classified as 'loss', corresponding entries in biological condition 2 are provided immediately following the information for condition 1.
+For instance, setting type='merge' and origin='condition1' allows you to query all TADs with a reorganization type of 'merge' (biological condition 1). 
+
+For each of significant reorganization TADs, except for those classified as 'loss', corresponding entries in biological condition 2 are provided immediately following the information for condition 1.
 
 **Merge:** "The reorganized TAD has a many-to-one identical or overlapping relationship with a TAD in  condition 2."  
 
