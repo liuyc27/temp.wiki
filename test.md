@@ -11,16 +11,16 @@ Results is saved to `<res/temp/temp.txt>`.
 - MultiComparison adjustment.
 
 ```
-python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/adjusted_TADs2.txt 
+python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/reorganized_TADs_GM12878_K562.txt 
 ```
-Results is saved to `<res/adjusted_TADs2.txt>`.
+Results is saved to `<res/reorganized_TADs_GM12878_K562.txt>`.
 
 - optional parameter **[--filter]**, only keeping reorganized TADs with *BH < 0.05*.
 
 ```
-python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/reorganized_TADs_GM12878_K562.tsv --filter true
+python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/reorganized_TADs_GM12878_K562_filter.txt --filter true
 ```
-Results is saved to `<res/reorganized_TADs_GM12878_K562.tsv>`.
+Results is saved to `<res/reorganized_TADs_GM12878_K562_filter.txt>`.
 
 
 - Classification of TADs into six subtypes.
@@ -32,18 +32,18 @@ In this step, you will need the TAD list form condition 2.
 Running the command:
 
 ```
-python diffdomain-py3/classification.py -d res/adjusted_TADs2.txt -t data/GSE63525_K562_Arrowhead_domainlist.txt --out res/
+python diffdomain-py3/classification.py -d res/reorganized_TADs_GM12878_K562.txt -t data/GSE63525_K562_Arrowhead_domainlist.txt --out res/reorganized_TADs_GM12878_K562_subtypes.txt
 ```
-Results is saved to `<res/adjusted_TADs2.txt_types.txt>`.
+Results is saved to `<res/reorganized_TADs_GM12878_K562_subtypes.txt>`.
 
 - Subdividing the strength-change type into two categories
 
 Running the command:
 
 ```
-python diffdomain-py3/subdivide_strength_change.py -f res/adjusted_TADs2.txt_types.txt -h1 https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic -h2 https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic -t1 data/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt -t2 data/GSE63525_K562_Arrowhead_domainlist.txt --out res/
+python diffdomain-py3/subdivide_strength_change.py -f res/reorganized_TADs_GM12878_K562_subtypes.txt -h1 https://hicfiles.s3.amazonaws.com/hiseq/gm12878/in-situ/combined.hic -h2 https://hicfiles.s3.amazonaws.com/hiseq/k562/in-situ/combined.hic -t1 data/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt -t2 data/GSE63525_K562_Arrowhead_domainlist.txt --out res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt
 ```
-Results is saved to `<res/_subdivide_strength_change.txt>`.
+Results is saved to `<res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt>`.
 
 # Note:
 ## 1. Output File Structure
