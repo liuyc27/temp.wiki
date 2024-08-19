@@ -1,4 +1,5 @@
 Hi, @PinpinSui, Example2 on Wiki has updated mathematical definitions of strength-change TAD subtypes. To be specific:
+
 Given a strength-change TAD :
 
       - m1: Median value of KR-normalized Hi-C contact frequencies within the TAD in condition 1.
