@@ -26,6 +26,7 @@ Results is saved to `<res/reorganized_TADs_GM12878_K562.tsv>`.
 - Classification of TADs into six subtypes.
 
 In this step, you will need the TAD list form condition 2. 
+
 `(e.g. data/GSE63525_K562_Arrowhead_domainlist.txt) `
 
 Running the command:
