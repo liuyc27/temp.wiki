@@ -48,7 +48,7 @@ Final results is saved to `<res/reorganized_TADs_GM12878_K562_subtypes_up_down.t
 # Note:
 ## 1. Output File Structure
 
-The output file <res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt> comprises multiple columns.
+The output file` <res/reorganized_TADs_GM12878_K562_subtypes_up_down.txt>` comprises multiple columns.
 
 - Chromosome Number (chr), Start Position (start), End Position (end), range, type, origin, subtype, significant.
 
