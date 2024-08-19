@@ -15,7 +15,7 @@ python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/adj
 ```
 Results is saved to `<res/adjusted_TADs2.txt>`.
 
-- optional parameter **[--filter]**, Filtering out reorganized TADs with *BH < 0.05*.
+- optional parameter **[--filter]**, only keeping reorganized with *BH < 0.05*.
 
 ```
 python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/reorganized_TADs_GM12878_K562.tsv --filter true
@@ -25,7 +25,7 @@ Results is saved to `<res/reorganized_TADs_GM12878_K562.tsv>`.
 
 - Classification of TADs
 
-In this step, you will need the tadlist of the second hic file.
+In this step, you will need the TAD list form condition 2.
 
 Running the command:
 
