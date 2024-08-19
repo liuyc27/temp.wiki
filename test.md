@@ -15,7 +15,7 @@ python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/adj
 ```
 Results is saved to `<res/adjusted_TADs2.txt>`.
 
-- optional parameter **[--filter]**, only keeping reorganized with *BH < 0.05*.
+- optional parameter **[--filter]**, only keeping reorganized TADs with *BH < 0.05*.
 
 ```
 python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/reorganized_TADs_GM12878_K562.tsv --filter true
@@ -23,9 +23,9 @@ python diffdomain-py3/diffdomains.py adjustment fdr_bh res/temp/temp.txt res/reo
 Results is saved to `<res/reorganized_TADs_GM12878_K562.tsv>`.
 
 
-- Classification of TADs
+- Classification of TADs into six subtypes.
 
-In this step, you will need the TAD list form condition 2.
+In this step, you will need the TAD list form condition 2.`(e.g. data/GSE63525_K562_Arrowhead_domainlist.txt) `
 
 Running the command:
 
@@ -34,7 +34,7 @@ python diffdomain-py3/classification.py -d res/adjusted_TADs2.txt -t data/GSE635
 ```
 Results is saved to `<res/adjusted_TADs2.txt_types.txt>`.
 
-- Subdivide the strength-change type into two categories
+- Subdividing the strength-change type into two categories
 
 Running the command:
 
