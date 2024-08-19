@@ -88,7 +88,7 @@ Given a strength-change TAD :
   
 ## 4. Demonstrations
 
-Here are A few simple demonstrations of the output from the subdivide_strength_change.py script.
+Here are a few simple demonstrations of the output from the subdivide_strength_change.py script.
 
 * Filtering TADs Reorganization Types by Location
 
