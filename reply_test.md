@@ -11,3 +11,12 @@ For detailed information on the input format for `dvsd multiple`, please refer t
 
 If you have any further questions, please feel free to ask!
 
+Hi @xxx,
+
+Thank you for your question.
+
+We have fixed the issue and uploaded the new version of diffDomain. Feel free to try running it with the .cool file.
+
+As for my previous response, please note that you do not have to make any modifications to the first column of the TAD.bed file.
+
+
