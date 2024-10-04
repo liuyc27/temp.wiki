@@ -19,4 +19,4 @@ We have fixed the issue and uploaded the new version of diffDomain. Feel free to
 
 As for my previous response, please note that you do not have to make any modifications to the first column of the TAD.bed file.
 
-
+If you have any further questions or need assistance, please don’t hesitate to reach out. 
