@@ -15,8 +15,8 @@ Hi @xxx,
 
 Thank you for your question.
 
-We have fixed the issue and uploaded the new version of diffDomain. Feel free to try running it with the .cool file.
+We have fixed the issue and updated diffDomain. Feel free to try running it with the .cool file.
 
 As for my previous response, please note that you do not have to make any modifications to the first column of the TAD.bed file.
 
-If you have any further questions or need assistance, please don’t hesitate to reach out. 
+Thank you for your support of diffDomain! If you have any further questions or need assistance, please don’t hesitate to reach out.
