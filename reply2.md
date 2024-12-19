@@ -18,4 +18,4 @@ The error you're encountering is due to the missing `'nbins'` key in the `.cool`
      ```
    - **Regenerate the .cool files**: If the metadata is missing, regenerate the cool files, ensuring they include the `'nbins'` field.
 
-By verifying these points, you should be able to resolve the issue. If the cooler files are correct and the problem persists, please feel free to reach out if you need further assistance.
+By verifying these points, you should be able to resolve the issue. If the cooler files are correct and the issue persists, don't hesitate to contact me for further assistance.
