@@ -10,7 +10,7 @@ The error you're encountering is due to the missing `'nbins'` key in the `.cool`
    - There could be a mismatch between the expected format or resolution of the input files.
 
 3. **Solution**:
-   - **Check the .cool files**: Ensure your cooler files (`A_10dpa_20000.matrix.cool` and `B_10dpa_20000.matrix.cool`) are correctly formatted and include the necessary metadata. You can use the following code to check the file's metadata:
+   - **Check the .cool files**: Ensure your cool files (`A_10dpa_20000.matrix.cool` and `B_10dpa_20000.matrix.cool`) are correctly formatted and include the necessary metadata. You can use the following code to check the file's metadata:
      ```python
      import cooler
      c = cooler.Cooler('A_10dpa_20000.matrix.cool')
